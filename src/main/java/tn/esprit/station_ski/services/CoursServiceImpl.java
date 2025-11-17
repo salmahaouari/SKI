@@ -23,17 +23,17 @@ public class CoursServiceImpl implements CoursService {
     }
 
     @Override
-    public List<Cours> getCours() {
+    public List<Cours> retriveveAllCours() {
         return coursRepository.findAll();
     }
 
-    @Override
-    public Cours getCours(Long numCours) {
-        return coursRepository.findById(numCours).orElseThrow();
-    }
+
+
 
     @Override
-    public void deleteCours(Long numCours) {
-        coursRepository.deleteById(numCours);
+    public Cours retriveveCours(Long numCours) {
+return coursRepository.findById(numCours).orElseThrow();
     }
+
+
 }

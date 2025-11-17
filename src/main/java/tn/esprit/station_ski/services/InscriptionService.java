@@ -1,12 +1,11 @@
 package tn.esprit.station_ski.services;
 
+import jakarta.servlet.Registration;
 import tn.esprit.station_ski.entites.Inscription;
-import java.util.List;
 
 public interface InscriptionService {
-    Inscription addInscription(Inscription inscription);
-    Inscription updateInscription(Inscription inscription);
-    List<Inscription> getInscriptions();
-    Inscription getInscription(Long numInscription);
-    void deleteInscription(Long numInscription);
+        Inscription addRegistrationAndAssignToSkier(Registration registration, Long numSkier);
+
+    Inscription assignRegistrationToCourse(Long numRegistration, Long numCourse);
+
 }

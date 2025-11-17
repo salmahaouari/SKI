@@ -5,9 +5,11 @@ import tn.esprit.station_ski.entites.Skieur;
 import java.util.List;
 
 public interface SkieurService {
+    List<Skieur> retrieveAllSkieurs();
+
     Skieur addSkieur(Skieur skieur);
-    Skieur updateSkieur(Skieur skieur);
-    List<Skieur> getSkieurs();
-    Skieur getSkieur(Long numSkieur);
-    void deleteSkieur(Long numSkieur);
+
+    void removeSkieur(Long numSkieur);
+
+    Skieur retrieveSkieur(Long numSkieur);
 }

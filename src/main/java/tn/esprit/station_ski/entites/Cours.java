@@ -29,14 +29,10 @@ public class Cours {
     private Float prix;
     private Integer creneau;
 
-    // Relations
     @ManyToOne
-    @JoinColumn(name = "moniteur_id")
     private Moniteur moniteur;
 
-    @ManyToOne
-    @JoinColumn(name = "piste_id")
-    private Piste piste;
+
     @OneToMany(mappedBy = "cours")
     private List<Inscription> inscriptions;
 

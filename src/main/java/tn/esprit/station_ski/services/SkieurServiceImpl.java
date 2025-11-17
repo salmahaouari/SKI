@@ -13,27 +13,23 @@ public class SkieurServiceImpl implements SkieurService {
     private SkieurRepository skieurRepository;
 
     @Override
+    public List<Skieur> retrieveAllSkieurs() {
+        return skieurRepository.findAll();
+    }
+
+    @Override
     public Skieur addSkieur(Skieur skieur) {
         return skieurRepository.save(skieur);
     }
 
     @Override
-    public Skieur updateSkieur(Skieur skieur) {
-        return skieurRepository.save(skieur);
+    public void removeSkieur(Long numSkieur) {
+
     }
 
     @Override
-    public List<Skieur> getSkieurs() {
-        return skieurRepository.findAll();
-    }
-
-    @Override
-    public Skieur getSkieur(Long numSkieur) {
+    public Skieur retrieveSkieur(Long numSkieur) {
         return skieurRepository.findById(numSkieur).orElseThrow();
     }
 
-    @Override
-    public void deleteSkieur(Long numSkieur) {
-        skieurRepository.deleteById(numSkieur);
-    }
 }

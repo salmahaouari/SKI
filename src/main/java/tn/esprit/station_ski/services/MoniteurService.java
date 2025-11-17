@@ -5,8 +5,13 @@ import java.util.List;
 
 public interface MoniteurService {
     Moniteur addMoniteur(Moniteur moniteur);
+
+    List<Moniteur> retrieveAllMoniteurs();
+
+
     Moniteur updateMoniteur(Moniteur moniteur);
-    List<Moniteur> getMoniteurs();
-    Moniteur getMoniteur(Long numMoniteur);
-    void deleteMoniteur(Long numMoniteur);
+
+    Moniteur retrieveMoniteur(Long numMoniteur);
+    Moniteur addInstructorAndAssignToCourse(Moniteur moniteur, Long numCourse);
+
 }

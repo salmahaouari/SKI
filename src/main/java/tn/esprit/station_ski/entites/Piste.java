@@ -22,6 +22,5 @@ public class Piste {
     private Integer longueur;
     private Integer pente;
 
-    @OneToMany(mappedBy = "piste")
-    private List<Cours> cours;
+
 }

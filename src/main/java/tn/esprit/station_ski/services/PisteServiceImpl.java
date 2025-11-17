@@ -14,6 +14,11 @@ public class PisteServiceImpl implements PisteService {
     private PisteRepository pisteRepository;
 
     @Override
+    public List<Piste> retrieveAllPistes() {
+        return pisteRepository.findAll();
+    }
+
+    @Override
     public Piste addPiste(Piste piste) {
         return pisteRepository.save(piste);
     }
@@ -24,17 +29,8 @@ public class PisteServiceImpl implements PisteService {
     }
 
     @Override
-    public List<Piste> getPistes() {
-        return pisteRepository.findAll();
-    }
-
-    @Override
-    public Piste getPiste(Long numPiste) {
+    public Piste retrievePiste(Long numPiste) {
         return pisteRepository.findById(numPiste).orElseThrow();
     }
 
-    @Override
-    public void deletePiste(Long numPiste) {
-        pisteRepository.deleteById(numPiste);
-    }
 }

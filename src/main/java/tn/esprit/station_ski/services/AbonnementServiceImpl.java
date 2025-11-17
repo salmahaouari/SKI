@@ -10,30 +10,5 @@ import java.util.List;
 @Service
 public class AbonnementServiceImpl implements AbonnementService {
 
-    private AbonnementRepository abonnementRepository;
 
-    @Override
-    public Abonnement addAbonnement(Abonnement abonnement) {
-        return abonnementRepository.save(abonnement);
-    }
-
-    @Override
-    public Abonnement updateAbonnement(Abonnement abonnement) {
-        return abonnementRepository.save(abonnement);
-    }
-
-    @Override
-    public List<Abonnement> getAbonnements() {
-        return abonnementRepository.findAll();
-    }
-
-    @Override
-    public Abonnement getAbonnement(Long numAbon) {
-        return abonnementRepository.findById(numAbon).orElseThrow();
-    }
-
-    @Override
-    public void deleteAbonnement(Long numAbon) {
-        abonnementRepository.deleteById(numAbon);
-    }
 }
